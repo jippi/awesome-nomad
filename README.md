@@ -40,6 +40,7 @@ Pull requests with additional tools and projects are more than welcome!
 
 ## Job Files and Packs
 
+- [afreidah/s3-orchestrator](https://github.com/afreidah/s3-orchestrator/tree/main/deploy/nomad) - Job file and Nomad Pack for s3-orchestrator, which places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with optional compression and encryption.
 - [hashicorp/nomad-pack-community-registry](https://github.com/hashicorp/nomad-pack-community-registry) - The official community registry for Nomad Pack templates.
 - [perrymanuk/hashi-homelab](https://github.com/perrymanuk/hashi-homelab) Job files for a small lightweight homelab based on nomad and consul from hashicorp.
 
